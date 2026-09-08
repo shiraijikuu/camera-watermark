@@ -1,5 +1,12 @@
 # camera-watermark — 相机照片水印工具
 
+> **官网 Website**：https://itangxs.top/camera-watermark/（EXIF 相机水印 · 跨平台落地页）
+> **在线试用 Try Online**：https://shiraijikuu.github.io/camera-watermark-pwa/
+
+[![官网 Website](https://img.shields.io/badge/官网-Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itangxs.top/camera-watermark/)
+[![在线试用 Try Online](https://img.shields.io/badge/在线试用-Try%20Online-green?style=for-the-badge)](https://shiraijikuu.github.io/camera-watermark-pwa/)
+[![GitHub](https://img.shields.io/badge/GitHub-源码-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shiraijikuu/camera-watermark)
+
 **EN:** camera-watermark is a friendly, open-source Windows helper for photographers. Pick a folder of camera photos, and it automatically reads the EXIF and stamps a clean watermark with your camera model, shutter, aperture and ISO. It handles RAW, lets you freely tweak position, size, color and font, exports in a click, supports plugins, and speaks 中文 / English / 繁體中文.
 
 **中文：** 一个给摄影爱好者准备的 Windows 小工具。选中照片文件夹，它自动读出相机参数，帮你把相机型号、快门、光圈、ISO 整整齐齐地印在照片上。支持 RAW，位置、大小、颜色、字体随意调，一键批量导出，还能装插件，界面有中 / 英 / 繁三种语言。
@@ -64,6 +71,8 @@
 | v3.0 | Android（Capacitor） | [shiraijikuu/camera-watermark-android](https://github.com/shiraijikuu/camera-watermark-android) |
 | v3.0 | Windows（Electron） | [shiraijikuu/camera-watermark-windows](https://github.com/shiraijikuu/camera-watermark-windows) |
 | v2.0 | Windows（Python Tkinter） | 本仓库 / this repo |
+
+- 官网 / Official website: https://itangxs.top/camera-watermark/
 
 > v3.0 的更新清单在 `app/update.json`（`download_android` / `download_windows` 分别指向两端 release）。
 
