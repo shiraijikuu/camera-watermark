@@ -1,6 +1,6 @@
 # camera-watermark — 相机照片水印工具
 
-> **官网 Website**：https://itangxs.top/camera-watermark/（EXIF 相机水印 · 跨平台落地页）
+> **官网 Website**：https://itangxs.top/camera-watermark/ （EXIF 相机水印 · 跨平台落地页）
 > **在线试用 Try Online**：https://shiraijikuu.github.io/camera-watermark-pwa/
 
 [![官网 Website](https://img.shields.io/badge/官网-Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itangxs.top/camera-watermark/)
