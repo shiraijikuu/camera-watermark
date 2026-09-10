@@ -2,6 +2,7 @@
 
 > **官网 Website**：https://itangxs.top/camera-watermark/ （EXIF 相机水印 · 跨平台落地页）
 > **在线试用 Try Online**：https://shiraijikuu.github.io/camera-watermark-pwa/
+> **PWA 仓库 PWA Repository**：https://github.com/shiraijikuu/camera-watermark-pwa
 
 [![官网 Website](https://img.shields.io/badge/官网-Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itangxs.top/camera-watermark/)
 [![在线试用 Try Online](https://img.shields.io/badge/在线试用-Try%20Online-green?style=for-the-badge)](https://shiraijikuu.github.io/camera-watermark-pwa/)
@@ -70,6 +71,7 @@
 |---|---|---|
 | v3.0 | Android（Capacitor） | [shiraijikuu/camera-watermark-android](https://github.com/shiraijikuu/camera-watermark-android) |
 | v3.0 | Windows（Electron） | [shiraijikuu/camera-watermark-windows](https://github.com/shiraijikuu/camera-watermark-windows) |
+| v3.0 | PWA（GitHub Pages） | [shiraijikuu/camera-watermark-pwa](https://github.com/shiraijikuu/camera-watermark-pwa) |
 | v2.0 | Windows（Python Tkinter） | 本仓库 / this repo |
 
 - 官网 / Official website: https://itangxs.top/camera-watermark/

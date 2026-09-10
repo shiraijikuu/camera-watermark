@@ -1,15 +1,17 @@
 {
   "version": "3.0",
+  "build": 12,
   "coreVersion": "3.0",
   "shellVersion": "3.0.0",
-  "releaseDate": "2026-09-04",
-  "download_url": "https://github.com/shiraijikuu/camera-watermark/releases",
-  "core_url": "https://cdn.jsdelivr.net/gh/shiraijikuu/camera-watermark@main/app/index.html",
-  "notes": {
-    "zh": "修复宽银幕模板照片被压扁（改为等比裁切）；顶部新增 GitHub 图标；接触印样补齐上下齿孔；纯介质模板去除空白水印区；画框模式恢复导出比例实时预览（build 6）。",
-    "en": "Fix CinemaScope photo stretching (proportional crop); add GitHub icon; restore contact-sheet sprockets on both edges; drop empty watermark band on pure-medium frames; bring back live export-ratio preview in frame mode (build 6)."
+  "releaseDate": "2026-09-10",
+  "downloads": {
+    "android": "https://github.com/shiraijikuu/camera-watermark-android/releases/latest",
+    "windows": "https://github.com/shiraijikuu/camera-watermark-windows/releases/latest",
+    "pwa": "https://github.com/shiraijikuu/camera-watermark-pwa/releases/latest"
   },
-  "download_android": "https://github.com/shiraijikuu/camera-watermark-android/releases/latest",
-  "download_windows": "https://github.com/shiraijikuu/camera-watermark-windows/releases/latest",
-  "build": 8
+  "download_url": "https://github.com/shiraijikuu/camera-watermark-android/releases/latest",
+  "notes": {
+    "zh": "文字模板变量按钮显示功能名称；修复系统分享图片数据与重定向；修复左右分离布局中品牌/参数大小不生效；同步三端内核。",
+    "en": "Show functional labels for template variables; fix shared-image data and redirect; fix badge size in split layout; sync the shared kernel across platforms."
+  }
 }
