@@ -296,14 +296,27 @@ def crop_to_export_ratio(img, key):
     return img.crop((0, y0, w, y0 + nh))
 
 
-BASE_TEMPLATE_PRESETS = {
-    '相机 + 参数（默认）': '{make}  {model}   {focal}  {shutter}  {aperture}  {iso}',
-    '相机 + 参数 + 日期': '{make}  {model}   {focal}  {shutter}  {aperture}  {iso}\n{date} {time}',
-    '仅相机': '{make}  {model}',
-    '仅参数': '{shutter}  {aperture}  {iso}',
-    '完整信息': '{make} {model}\n{lens}\n{focal}  {shutter}  {aperture}  {iso}\n{date} {time}',
-    '自定义（可保存）': None,  # 特殊：恢复 config 里保存的自定义模板
-}
+def _load_builtin_text_presets():
+    """从 MIT 模板目录 templates/text_presets.json 加载内置文字模板预设。
+
+    模板数据单独以 MIT 授权（见 templates/LICENSE 与 LICENSE-SCOPE.md）；
+    加载、与插件预设合并、配置持久化和渲染逻辑仍属于核心代码。
+    JSON 中 template 为 null 的项表示特殊占位（自定义内容从用户配置恢复）。
+    """
+    path = _resource_path(os.path.join('templates', 'text_presets.json'))
+    with open(path, 'r', encoding='utf-8') as f:
+        data = json.load(f)
+    presets = {}
+    for item in data.get('presets', []):
+        name = item.get('name')
+        if not name:
+            continue
+        tpl = item.get('template')
+        presets[name] = None if tpl is None else str(tpl)
+    return presets
+
+
+BASE_TEMPLATE_PRESETS = _load_builtin_text_presets()
 
 def _rebuild_presets():
     global TEMPLATE_PRESETS
@@ -1610,7 +1623,7 @@ class App:
         self._rebuild_plugin_settings_menu()
         ttk.Button(f, text=tr('插件商店'), command=self.open_plugin_store).pack(fill='x', pady=3)
         ttk.Label(f, text=tr('当前版本 v') + APP_VERSION, foreground='#888').pack(anchor='w', pady=(10, 2))
-        ttk.Label(f, text=tr('作者：Shiraijikuu　·　AI 协助：OpenAI Codex　·　MIT 开源'),
+        ttk.Label(f, text=tr('作者：Shiraijikuu　·　AI 协助：OpenAI Codex　·　许可：核心 PolyForm NC 1.0.0；历史版本 MIT'),
                   foreground='#aaa', wraplength=232).pack(anchor='w', pady=2)
     def _build_text_tab(self, nb):
         f = ttk.Frame(nb, padding=8)

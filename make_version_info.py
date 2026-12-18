@@ -38,7 +38,7 @@ content = """VSVersionInfo(
          StringStruct(u'FileDescription', u'camera-watermark - camera photo watermark tool / 相机照片水印工具'),
          StringStruct(u'FileVersion', u'%s'),
          StringStruct(u'InternalName', u'camera-watermark'),
-         StringStruct(u'LegalCopyright', u'Copyright (c) 2026 Shiraijikuu, MIT License'),
+         StringStruct(u'LegalCopyright', u'Copyright (c) 2026 Shiraijikuu; core code PolyForm Noncommercial 1.0.0, specified assets and prior releases MIT. See LICENSE-SCOPE.md'),
          StringStruct(u'OriginalFilename', u'camera-watermark.exe'),
          StringStruct(u'ProductName', u'camera-watermark'),
          StringStruct(u'ProductVersion', u'%s')])

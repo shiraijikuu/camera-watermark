@@ -21,7 +21,8 @@
 - **Version / 版本：** v2.0.0
 - **Author / 作者：** Shiraijikuu (GitHub)
 - **AI assistance / AI 协助：** OpenAI Codex
-- **License / 许可证：** MIT (LICENSE)
+- **License / 许可证：** 核心代码 PolyForm Noncommercial 1.0.0；`templates/`、`app/templates/` 自有模板数据、公开插件规范与列明素材为 MIT；历史版本继续 MIT。详见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。使用本软件产出的商业作品不受核心代码非商业条款限制，见 [COMMERCIAL-WORK-PERMISSION.md](COMMERCIAL-WORK-PERMISSION.md)。
+  EN: Core code under PolyForm Noncommercial 1.0.0; first-party template data under `templates/` and `app/templates/`, public specs and specified assets are MIT; historical releases remain MIT. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md). Commercial works produced with the software are permitted under [COMMERCIAL-WORK-PERMISSION.md](COMMERCIAL-WORK-PERMISSION.md).
 
 ## Features / 特性
 
@@ -166,19 +167,19 @@ See CHANGELOG.md; releases live in releases/vX.Y.Z/. 版本历史见 CHANGELOG.m
 
 ## Antivirus False Positive / 杀毒软件误报
 
-**EN:** camera-watermark is open-source (MIT) and built with PyInstaller as an unsigned single-file exe. Some antivirus engines may flag it as a false positive (heuristics are sensitive to unsigned, self-extracting executables that also self-update). If your antivirus quarantines it:
+**EN:** Current camera-watermark source is source-available under PolyForm Noncommercial 1.0.0 (releases published before the license migration remain MIT); it is built with PyInstaller as an unsigned single-file exe. Some antivirus engines may flag it as a false positive (heuristics are sensitive to unsigned, self-extracting executables that also self-update). If your antivirus quarantines it:
 
 1. **Unblock the downloaded file** (if it shows "Windows protected your PC"): right-click → Properties → Unblock; or run `Unblock-File .\camera-watermark.exe` in PowerShell.
 2. **Add an exclusion**: Windows Security → Virus & threat protection → Manage settings → Exclusions → add the folder containing camera-watermark.exe.
 3. **Report the false positive to Microsoft**: https://www.microsoft.com/en-us/wdsi/filesubmission (usually cleared within a few days).
-4. Verify it yourself: the source is public (MIT); build from source per RELEASE.md.
+4. Verify it yourself: the source is public under the license of each release (PolyForm NC 1.0.0 for current versions; MIT for older releases); build from source per RELEASE.md.
 
-**中文：** camera-watermark 是开源（MIT）软件，用 PyInstaller 打包成无签名的单文件 exe。部分杀毒软件可能误报（启发式引擎对"无签名、自解压、还会自动更新"的程序比较敏感）。如果被杀软隔离：
+**中文：** 当前版本源码按 PolyForm Noncommercial 1.0.0 公开（许可证迁移前发布的旧版本仍为 MIT），用 PyInstaller 打包成无签名的单文件 exe。部分杀毒软件可能误报（启发式引擎对"无签名、自解压、还会自动更新"的程序比较敏感）。如果被杀软隔离：
 
 1. **解除下载锁定**（提示"Windows 已保护你的电脑"时）：右键 → 属性 → 解除锁定；或在 PowerShell 执行 `Unblock-File .\camera-watermark.exe`。
 2. **加入排除项**：Windows 安全中心 → 病毒和威胁防护 → 管理设置 → 排除项 → 添加包含 camera-watermark.exe 的文件夹。
 3. **向微软提交误报**：https://www.microsoft.com/en-us/wdsi/filesubmission （通常几天内清除）。
-4. 自行验证：源码公开（MIT），可按 RELEASE.md 从源码自行打包。
+4. 自行验证：源码按对应版本许可证公开（当前为 PolyForm NC 1.0.0，旧版本为 MIT），可按 RELEASE.md 从源码自行打包。
 
 ## Release Notes / 更新公告（v2.0.0）
 

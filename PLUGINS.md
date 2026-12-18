@@ -1,3 +1,6 @@
+> **License / 许可：** 本文件是 camera-watermark 的公开插件与模板变量扩展规范，按 MIT License 发布（见 [`LICENSE-MIT`](LICENSE-MIT) 与 [`LICENSE-SCOPE.md`](LICENSE-SCOPE.md)）。该 MIT 许可不延伸到软件核心代码。
+> 本文件（公开插件/模板规范）以 MIT 许可证发布；核心代码另行适用 PolyForm Noncommercial 1.0.0。
+
 > **Note / 说明：** A plugin watermark style is drawn **on top of** the text watermark,
 > so text and image watermarks can coexist. If you only want the plugin style,
 > leave the text template empty. 插件水印样式会**叠加在文字水印之上**（文字+图片可同时显示）；

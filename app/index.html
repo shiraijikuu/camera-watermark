@@ -3137,6 +3137,8 @@ SOFTWARE.
   </div>
 </div>
 
+<script src="templates/frames.js"></script>
+<script src="templates/text-presets.js"></script>
 <script>
 "use strict";
 /* roundRect polyfill */
@@ -5830,35 +5832,7 @@ function fontStack(){if(state.fontFamily==='system')return'"Segoe UI","Microsoft
  return'"'+state.fontFamily+'","Segoe UI","Microsoft YaHei",sans-serif';}
 
 /* ================= 画框模板库（frame）：数据驱动，预览=导出同源 ================= */
-const FRAME_CATS=[['bar','经典底栏'],['letter','电影黑边'],['brand','品牌风'],['film','胶片相纸'],['pro','专业流行']];
-// inset: 照片外留白占整画布比例 t/b/l/r；dark=深底（浅字）；mat=照片衬底色
-const FRAMES=[
- // ---- 经典底栏 ----
- {id:'classic',cat:'bar',zh:'经典底栏',en:'Classic bar',bg:'#ffffff',inset:{t:.035,b:.15,l:.035,r:.035},bar:{place:'center'},tc:'#1a1a1a',sc:'#8a8a8a',photo:{shadow:true}},
- {id:'magazine',cat:'bar',zh:'杂志双栏',en:'Magazine',bg:'#ffffff',inset:{t:.02,b:.11,l:.02,r:.02},bar:{place:'split'},tc:'#1f2937',sc:'#9aa0a8',photo:{}},
- {id:'minwhite',cat:'bar',zh:'纯白留白',en:'Minimal white',bg:'#ffffff',inset:{t:.06,b:.135,l:.06,r:.06},bar:{place:'center'},tc:'#9a9a9a',sc:'#c0c0c0',photo:{}},
- {id:'minimal',cat:'bar',zh:'极简角标',en:'Minimal corner',bg:'#ffffff',inset:{t:.015,b:.055,l:.015,r:.015},bar:{place:'corner'},tc:'#555555',sc:'#8a8a8a',photo:{}},
- // ---- 电影黑边 ----
- {id:'cinematic',cat:'letter',zh:'电影黑边',en:'Cinematic',bg:'#000000',dark:true,inset:{t:.09,b:.13,l:0,r:0},bar:{place:'split'},tc:'#f5f5f5',sc:'#b9b9b9',photo:{}},
- {id:'scope',cat:'letter',zh:'宽银幕 2.35:1',en:'CinemaScope',bg:'#000000',dark:true,contentRatio:2.35,inset:{t:.12,b:.14,l:0,r:0},bar:{place:'split'},tc:'#f5f5f5',sc:'#b9b9b9',photo:{}},
- {id:'pureblack',cat:'letter',zh:'纯黑极简',en:'Black minimal',bg:'#0a0a0a',dark:true,inset:{t:.04,b:.135,l:.04,r:.04},bar:{place:'center'},tc:'#ececec',sc:'#9a9a9a',photo:{}},
- // ---- 品牌风 ----
- {id:'leica',cat:'brand',zh:'徕卡风',en:'Leica',bg:'#ffffff',inset:{t:.045,b:.13,l:.03,r:.03},bar:{place:'split'},accent:'#e20612',decor:['leicaLine'],tc:'#1a1a1a',sc:'#7d7d7d',photo:{}},
- {id:'fuji',cat:'brand',zh:'富士经典',en:'Fujifilm',bg:'#f4f1e8',inset:{t:.03,b:.13,l:.03,r:.03},bar:{place:'split'},accent:'#0b7a3b',decor:['filmTag'],tc:'#1d1d1d',sc:'#7a7a72',photo:{}},
- {id:'hasselblad',cat:'brand',zh:'哈苏',en:'Hasselblad',bg:'#0a0a0a',dark:true,inset:{t:.03,b:.135,l:.03,r:.03},bar:{place:'center'},accent:'#e08214',tc:'#f0ece4',sc:'#b9ac97',photo:{}},
- // ---- 胶片相纸 ----
- {id:'polaroid',cat:'film',zh:'拍立得',en:'Polaroid',bg:'#ffffff',inset:{t:.045,b:.20,l:.045,r:.045},bar:{place:'center'},tc:'#333333',sc:'#9a9a9a',photo:{shadow:true}},
- {id:'vintage',cat:'film',zh:'复古胶片',en:'Vintage',bg:'#e9dcc0',inset:{t:.045,b:.14,l:.045,r:.045},bar:{place:'center'},tc:'#6b5a38',sc:'#97855f',photo:{shadow:true}},
- {id:'pastel',cat:'film',zh:'马卡龙粉',en:'Pastel',bg:'#f6d9e3',inset:{t:.05,b:.14,l:.05,r:.05},bar:{place:'center'},tc:'#8a5a6b',sc:'#b08494',photo:{round:.04,shadow:true}},
- {id:'album',cat:'film',zh:'旧相册',en:'Photo album',bg:'#ede2cc',inset:{t:.045,b:.045,l:.03,r:.03},bar:{place:'none'},mat:{color:'#fdfaf2',out:.012},decor:['cornerTri'],tc:'#5a4a32',sc:'#9c8b66',photo:{}},
- {id:'filmstrip',cat:'film',zh:'胶片齿孔',en:'Film strip',bg:'#0a0a0a',dark:true,inset:{t:.04,b:.04,l:.035,r:.035},bar:{place:'none'},decor:['sprocketLR'],tc:'#eeeeee',sc:'#a8a8a8',photo:{}},
- {id:'contact',cat:'film',zh:'接触印样',en:'Contact sheet',bg:'#0a0a0a',dark:true,inset:{t:.06,b:.06,l:.04,r:.04},bar:{place:'none'},mat:{color:'#ffffff',out:.006},decor:['sprocketTB'],tc:'#f5f5f5',sc:'#bdbdbd',photo:{}},
- {id:'darkroom',cat:'film',zh:'暗房样片',en:'Darkroom proof',bg:'#0d0d0d',dark:true,inset:{t:.05,b:.05,l:.05,r:.05},bar:{place:'none'},mat:{color:'#f5efe1',out:.04},decor:['proofStamp'],tc:'#e8e0cf',sc:'#a99e88',photo:{}},
- // ---- 专业/流行 ----
- {id:'cropmarks',cat:'pro',zh:'印刷标记',en:'Crop marks',bg:'#ffffff',inset:{t:.07,b:.12,l:.07,r:.07},bar:{place:'split'},cmyk:true,decor:['cropL'],tc:'#404040',sc:'#8a8a8a',photo:{}},
- {id:'frosted',cat:'pro',zh:'磨砂玻璃',en:'Frosted',bg:'blur',dark:true,inset:{t:.04,b:.14,l:.04,r:.04},bar:{place:'center',chip:true},tc:'#ffffff',sc:'#e6e6e6',photo:{round:.05,shadow:true}},
- {id:'datestamp',cat:'pro',zh:'日期纪念',en:'Date stamp',bg:'#ffffff',inset:{t:.045,b:.16,l:.045,r:.045},bar:{place:'center'},dateAccent:'#d9772b',tc:'#222222',sc:'#b5b5b5',photo:{shadow:true}}
-];
+/* 内置画框模板数据已迁移至 templates/frames.js（MIT），由页面在主脚本前加载；此处仅保留渲染逻辑。 */
 function getFrame(id){for(const f of FRAMES){if(f.id===id)return f;}return FRAMES[0];}
 function frameOpts(){return{photoWidth:state.framePhotoWidth,infoBarH:state.frameInfoBarH,margin:state.frameMargin/100,offX:state.framePhotoOffX,offY:state.framePhotoOffY};}
 function frameOutSize(sw,sh,t,o){
@@ -7184,10 +7158,7 @@ function importPresets(file){
  reader.readAsText(file);
 }
 document.getElementById('btnTpl').onclick=async()=>{
- const items=[['经典相机水印','{make}  {model}\n{focal}  {aperture}  {shutter}  {iso}','模糊卡片→左右分离'],
-  ['极简白字底部','{aperture}  {shutter}  {iso}','文字水印→左下'],
-  ['品牌标+参数（模糊卡）','{make} {model}','模糊卡片 + 字段模板「品牌标 / F / S / ISO」'],
-  ['日期纪念','{camera}\n{date}','文字水印→右下']];
+ const items=TEXT_TEMPLATE_PRESETS;
  const presetList=await loadPresets();const presetNames=Object.keys(presetList);
   const presetHtml='<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border)"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><b>'+L('我的配置预设','My presets')+'</b>'+
    '<span><button id="btnExportPresets" style="padding:3px 10px;font-size:12px;margin-right:4px">'+L('导出','Export')+'</button>'+
@@ -7240,7 +7211,7 @@ function aboutHTML(){
  '<div style="margin-top:10px;padding-top:8px;border-top:1px solid var(--line)">'+
  L('作者：','Author: ')+'<b>'+CWM_AUTHOR+'</b><br>'+
  'GitHub：'+link+'<br>'+
- L('开源协议：MIT License','License: MIT License')+'</div>'+
+ L('协议：核心代码 PolyForm NC 1.0.0，历史版本 MIT；授权范围与商用作品许可见 LICENSE-SCOPE.md / COMMERCIAL-WORK-PERMISSION.md','License: PolyForm NC 1.0.0 for current code; prior releases MIT. See LICENSE-SCOPE.md and COMMERCIAL-WORK-PERMISSION.md')+'</div>'+
  '<ul style="margin:8px 0 0 18px"><li>'+L('支持格式：JPG / PNG / WEBP / BMP；RAW 暂不支持。','Supported: JPG / PNG / WEBP / BMP; RAW not supported.')+'</li>'+
  '<li>'+L('自定义字体支持 ttf / otf / ttc。','Custom fonts: ttf / otf / ttc.')+'</li>'+
  '<li>'+L('品牌 logo 可在图片水印槽位选择内置预设或上传自己的 PNG。','Use built-in brand logos or upload your own PNG in the logo slots.')+'</li></ul></div>';

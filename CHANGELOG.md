@@ -10,6 +10,15 @@
 
 ## [未发布 / Unreleased]
 
+### 许可证变更（待发布，生效版本以发布说明为准）
+
+- 自研核心代码由 MIT 迁移为 **PolyForm Noncommercial License 1.0.0**；公开插件/模板规范 `PLUGINS.md` 与列明的自有素材保持 MIT；第三方数据（`data/android_models.json`，CC BY-NC-SA 4.0）、内嵌库与品牌素材保留原许可。
+- 新增 `LICENSE-SCOPE.md`（精确授权范围与历史边界）、`LICENSE-MIT`（MIT 文本）、`COMMERCIAL-WORK-PERMISSION.md`（商用作品额外许可）与 `NOTICE`。
+- 明确允许使用本软件处理、生成的照片/作品用于商业摄影、客户交付、自媒体与电商等商业活动；该许可不覆盖软件核心代码本身的商业化。
+- 迁移提交之前的全部 Tag/Release 与历史代码继续按 MIT 授权，不重写 Git 历史、不删除旧发布。
+- 同步更新 README、关于界面、语言表与 Windows 版本资源中的许可声明。
+- 将自有内置模板数据抽取为独立 MIT 目录：Python 版 `templates/text_presets.json`，v3 Web 内核 `app/templates/frames.js`、`app/templates/text-presets.js`；模板渲染、事件、合并与持久化逻辑仍为 PolyForm NC。功能、渲染结果与旧配置兼容保持不变。
+
 ### 调整
 - 产品名统一改为 **camera-watermark**（与仓库同名，原 Photo Watermark / PWM）：窗口标题、exe 文件名
   （camera-watermark.exe）、版本信息、任务栏 ID（shiraijikuu.camera-watermark）、日志文件

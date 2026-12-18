@@ -1,0 +1,29 @@
+{
+  "_comment": "Camera-WaterMark built-in text template presets. MIT licensed; see templates/LICENSE and LICENSE-SCOPE.md. null template = user-saved custom preset sentinel.",
+  "presets": [
+    {
+      "name": "相机 + 参数（默认）",
+      "template": "{make}  {model}   {focal}  {shutter}  {aperture}  {iso}"
+    },
+    {
+      "name": "相机 + 参数 + 日期",
+      "template": "{make}  {model}   {focal}  {shutter}  {aperture}  {iso}\n{date} {time}"
+    },
+    {
+      "name": "仅相机",
+      "template": "{make}  {model}"
+    },
+    {
+      "name": "仅参数",
+      "template": "{shutter}  {aperture}  {iso}"
+    },
+    {
+      "name": "完整信息",
+      "template": "{make} {model}\n{lens}\n{focal}  {shutter}  {aperture}  {iso}\n{date} {time}"
+    },
+    {
+      "name": "自定义（可保存）",
+      "template": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Required Notice: Copyright (c) 2026 Shiraijikuu and OpenAI Codex
+
+This project uses a split license. See:
+- LICENSE: PolyForm Noncommercial License 1.0.0 (self-developed core code).
+- LICENSE-MIT: MIT License for the whitelisted components in LICENSE-SCOPE.md
+  and for historical releases published under MIT.
+- LICENSE-SCOPE.md: exact file/directory scope, effective version/commit boundary,
+  third-party components, data, fonts and trademarks.
+- COMMERCIAL-WORK-PERMISSION.md: additional permission for commercial works
+  produced with the software.
+
+Third-party code, dependencies, data, fonts and assets retain their original
+licenses and copyright notices. Trademarks are not licensed.
